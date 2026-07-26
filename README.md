@@ -1,4 +1,4 @@
-# 🛡️ RansomGuard
+# 🛡️ RansomGuard💫
 ## Final year Btech project - Yadnesh Somashe and 3 others
 ### Adaptive, Explainable, and Lightweight Ransomware Detection for Real-Time Threat Mitigation.
 
